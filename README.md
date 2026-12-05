@@ -21,3 +21,7 @@ A native Kotlin + Jetpack Compose starter app for a personal content library.
 3. Run the `app` configuration on an Android emulator or device (Android 8.0 / API 26+).
 
 This source project is a prototype starter; it has not been built or tested in an Android SDK environment here.
+
+
+## Build APK with GitHub Actions
+Every push to `main` that changes the Android app or Gradle files builds a debug APK. Open the repository's **Actions** tab, select **Build Android APK**, and download the `streamnest-debug-apk` artifact from a successful run. You can also use **Run workflow** to start a build manually.
